@@ -1,4 +1,5 @@
 # Week 4 - fw01
+Find simple version [here](https://github.com/cdbizzle/Tech-Journal/tree/master/SEC350-Rolling-Config)
 ## interface
 <pre>
 set interfaces ethernet eth0 address '10.0.17.112/24'
