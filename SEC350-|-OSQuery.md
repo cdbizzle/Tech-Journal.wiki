@@ -15,7 +15,6 @@ $ sudo yum install osquery
 ```
 3. Create a new file in `/etc/osquery/` called `osquery.conf`:  
 This configuration will send system info and user info in 60 second intervals  
-
 ```
 {
     "options": {
