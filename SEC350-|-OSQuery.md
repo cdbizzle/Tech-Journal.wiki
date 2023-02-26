@@ -2,3 +2,13 @@
 ### Open Firewall to Allow Installation on web01
 ![image](https://user-images.githubusercontent.com/71033480/221436004-184942dc-47a4-4b50-a900-ac0211880038.png)  
 *Make sure to delete this after the installation is complete!  
+### Install OSQuery
+Use CRD to SSH into web01 from mgmt01  
+1. Install yum-utils: `sudo yum install yum-utils`  
+2. Install dependencies and packages:  
+```
+curl -L https://pkg.osquery.io/rpm/GPG | sudo tee /etc/pki/rpm-gpg/RPM-GPG-KEY-osquery
+sudo yum-config-manager --add-repo https://pkg.osquery.io/rpm/osquery-s3-rpm.repo
+sudo yum-config-manager --enable osquery-s3-rpm-repo
+sudo yum install osquery
+```
