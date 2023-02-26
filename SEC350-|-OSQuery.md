@@ -13,7 +13,9 @@ $ sudo yum-config-manager --add-repo https://pkg.osquery.io/rpm/osquery-s3-rpm.r
 $ sudo yum-config-manager --enable osquery-s3-rpm-repo
 $ sudo yum install osquery
 ```
-3. Create a new file in `/etc/osquery/` called `osquery.conf`:
+3. Create a new file in `/etc/osquery/` called `osquery.conf`:  
+This configuration will send system info and user info in 60 second intervals  
+
 ```
 {
     "options": {
