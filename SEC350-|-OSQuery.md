@@ -14,5 +14,5 @@ sudo yum-config-manager --enable osquery-s3-rpm-repo
 sudo yum install osquery
 ```
 3. Copy example file: `cp /opt/osquery/share/osquery/osquery.example.conf /etc/osquery/osquery.conf`  
-4. Navigate to Wazuh GUI > Management > Groups > [GROUP] > Files > agent.conf  
+4. Navigate to `Wazuh GUI > Management > Groups > [GROUP] > Files > agent.conf` and add following config:  
 ![image](https://user-images.githubusercontent.com/71033480/221437987-6a3efe47-ef36-4af8-8745-a13eeae7dcbb.png)
