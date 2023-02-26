@@ -13,7 +13,27 @@ sudo yum-config-manager --add-repo https://pkg.osquery.io/rpm/osquery-s3-rpm.rep
 sudo yum-config-manager --enable osquery-s3-rpm-repo
 sudo yum install osquery
 ```
-3. Copy example file: `cp /opt/osquery/share/osquery/osquery.example.conf /etc/osquery/osquery.conf`  
+3. Create a new file in `/etc/osquery/` called `osquery.conf`:
+```
+{
+    "options": {
+        "config_plugin": "filesystem",
+        "logger_plugin": "filesystem",
+        "flagfile": "/etc/osquery/myflags.txt",
+        "utc": "true"
+    },
+    "schedule": {
+        "system_info": {
+        "query": "SELECT hostname, cpu_brand, physical_memory FROM system_info;",
+        "interval": 60
+        },
+        "user_info": {
+        "query": "SELECT * FROM users;",
+        "interval": 60
+        }
+    }
+}
+```
 4. Navigate to `Wazuh GUI > Management > Groups > [GROUP] > Files > agent.conf` and add following config:  
 ![image](https://user-images.githubusercontent.com/71033480/221437987-6a3efe47-ef36-4af8-8745-a13eeae7dcbb.png)
 5. Restart Wazuh service: `sudo systemctl restart wazuh-manager`  
