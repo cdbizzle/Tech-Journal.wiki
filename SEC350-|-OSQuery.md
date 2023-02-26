@@ -36,7 +36,8 @@ This configuration will send system info and user info in 60 second intervals
 ```
 4. Navigate to `Wazuh GUI > Management > Groups > [GROUP] > Files > agent.conf` and add following config:  
 ![image](https://user-images.githubusercontent.com/71033480/221444248-70e6260b-e2e8-413a-b350-448664c66259.png)  
-5. Restart Wazuh service: `sudo systemctl restart wazuh-manager`  
+5. Restart Wazuh service (wazuh): `sudo systemctl restart wazuh-manager`  
+6. Restart Wazuh agent service (web01): `sudo systemctl restart wazuh-agent`  
 
 ### Resources
 https://documentation.wazuh.com/current/user-manual/capabilities/osquery.html
