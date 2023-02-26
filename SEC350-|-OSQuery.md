@@ -12,8 +12,9 @@ $ curl -L https://pkg.osquery.io/rpm/GPG | sudo tee /etc/pki/rpm-gpg/RPM-GPG-KEY
 $ sudo yum-config-manager --add-repo https://pkg.osquery.io/rpm/osquery-s3-rpm.repo
 $ sudo yum-config-manager --enable osquery-s3-rpm-repo
 $ sudo yum install osquery
+3. 
 ```
-3. Create a new file in `/etc/osquery/` called `osquery.conf`:  
+4. Create a new file in `/etc/osquery/` called `osquery.conf`:  
 This configuration will send system info and user info in 60 second intervals  
 ```
 {
@@ -34,10 +35,10 @@ This configuration will send system info and user info in 60 second intervals
     }
 }
 ```
-4. Navigate to `Wazuh GUI > Management > Groups > [GROUP] > Files > agent.conf` and add following config:  
+5. Navigate to `Wazuh GUI > Management > Groups > [GROUP] > Files > agent.conf` and add following config:  
 ![image](https://user-images.githubusercontent.com/71033480/221444248-70e6260b-e2e8-413a-b350-448664c66259.png)  
-5. Restart Wazuh service (wazuh): `sudo systemctl restart wazuh-manager`  
-6. Restart Wazuh agent service (web01): `sudo systemctl restart wazuh-agent`  
+6. Restart Wazuh service (wazuh): `sudo systemctl restart wazuh-manager`  
+7. Restart Wazuh agent service (web01): `sudo systemctl restart wazuh-agent`  
 
 ### Resources
 https://documentation.wazuh.com/current/user-manual/capabilities/osquery.html
