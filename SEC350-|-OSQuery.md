@@ -8,10 +8,10 @@ Use CRD to SSH into web01 from mgmt01
 1. Install yum-utils: `sudo yum install yum-utils`  
 2. Install dependencies and packages:  
 ```
-curl -L https://pkg.osquery.io/rpm/GPG | sudo tee /etc/pki/rpm-gpg/RPM-GPG-KEY-osquery
-sudo yum-config-manager --add-repo https://pkg.osquery.io/rpm/osquery-s3-rpm.repo
-sudo yum-config-manager --enable osquery-s3-rpm-repo
-sudo yum install osquery
+$ curl -L https://pkg.osquery.io/rpm/GPG | sudo tee /etc/pki/rpm-gpg/RPM-GPG-KEY-osquery
+$ sudo yum-config-manager --add-repo https://pkg.osquery.io/rpm/osquery-s3-rpm.repo
+$ sudo yum-config-manager --enable osquery-s3-rpm-repo
+$ sudo yum install osquery
 ```
 3. Create a new file in `/etc/osquery/` called `osquery.conf`:
 ```
