@@ -36,3 +36,7 @@ sudo yum install osquery
 4. Navigate to `Wazuh GUI > Management > Groups > [GROUP] > Files > agent.conf` and add following config:  
 ![image](https://user-images.githubusercontent.com/71033480/221437987-6a3efe47-ef36-4af8-8745-a13eeae7dcbb.png)
 5. Restart Wazuh service: `sudo systemctl restart wazuh-manager`  
+
+### Resources
+https://documentation.wazuh.com/current/user-manual/capabilities/osquery.html
+https://www.osquery.io/downloads/official/5.7.0
