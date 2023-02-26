@@ -19,7 +19,6 @@ sudo yum install osquery
     "options": {
         "config_plugin": "filesystem",
         "logger_plugin": "filesystem",
-        "flagfile": "/etc/osquery/myflags.txt",
         "utc": "true"
     },
     "schedule": {
