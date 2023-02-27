@@ -12,10 +12,9 @@ $ curl -L https://pkg.osquery.io/rpm/GPG | sudo tee /etc/pki/rpm-gpg/RPM-GPG-KEY
 $ sudo yum-config-manager --add-repo https://pkg.osquery.io/rpm/osquery-s3-rpm.repo
 $ sudo yum-config-manager --enable osquery-s3-rpm-repo
 $ sudo yum install osquery
+```
 3. Navigate to `Wazuh GUI > Settings > Modules > Threat Detection and Response > Turn On OSQuery`:  
 ![image](https://user-images.githubusercontent.com/71033480/221445668-e101f0ff-6197-4823-b099-8785f078d248.png)  
-
-```
 4. Create a new file in `/etc/osquery/` called `osquery.conf`:  
 This configuration will send system info and user info in 60 second intervals  
 ```
