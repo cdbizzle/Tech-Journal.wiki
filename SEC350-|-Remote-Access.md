@@ -1,4 +1,5 @@
 ## Remote Access Research and Integration Project
+For this project I chose Wireguard because of the easy integration with VyOS. Thanks to David Thomsen for the help!  
 enter video demo link here
 ### Install and Configure Wireguard on Traveler
 1. On traveler-cole: Navigate to www.wireguard.com/install/  
@@ -13,7 +14,7 @@ For this step I organized all the edge01 firewall commands into one script. For 
 3. Run script: `./edgeWG.sh`
 4. Show and copy server public key: `sudo wg show wg0 public-key`  
 ### Traveler Client Configurations Cont.
-1. Right click on your named tunnel in Wireguard GUI  
+1. Right click on named tunnel in Wireguard GUI  
 2. Making following changes: Add [Interface] Address and [Peer] PublicKey, AllowedIPs, and Endpoint  
 _Remember, the [Peer] PublicKey is the server public key we copied earlier. Additionally, the IPs used here must be the same as what was used in the script._  
 ![image](https://user-images.githubusercontent.com/71033480/229663143-3ba9aee2-ceed-42c7-890a-5437a46fffc7.png)
@@ -29,7 +30,14 @@ Now that all the firewall configurations have been made to edge01 and fw-mgmt, w
 2. Review the logs to make sure there are no errors: Click 'Log' at the top  
 If all is well, it should look like this after activation:  
 ![image](https://user-images.githubusercontent.com/71033480/229665245-20503724-8ab9-4ee2-97d2-622fd65ca050.png)
-
-
+### Test RDP Functionality
+1. On traveler, open RDP  
+2. Connect to mgmt02: 172.16.200.11  
+If everything is configured right, there will be a prompt for credentials followed by a successful login/connection
+### Resources
+https://docs.vyos.io/en/latest/configuration/interfaces/wireguard.html?highlight=wireguard#site-to-site-vpn
+https://www.wireguard.com/#conceptual-overview
+https://www.wireguard.com/install/
+https://www.wireguard.com/quickstart/
 
 
