@@ -30,14 +30,15 @@ Now that all the firewall configurations have been made to edge01 and fw-mgmt, w
 2. Review the logs to make sure there are no errors: Click 'Log' at the top  
 If all is well, it should look like this after activation:  
 ![image](https://user-images.githubusercontent.com/71033480/229665245-20503724-8ab9-4ee2-97d2-622fd65ca050.png)
+_Following RDP connection, there will be handshakes visible in the log_
 ### Test RDP Functionality
 1. On traveler, open RDP  
 2. Connect to mgmt02: 172.16.200.11  
-If everything is configured right, there will be a prompt for credentials followed by a successful login/connection
+If everything is configured correctly, there will be a prompt for credentials followed by a successful login/connection
 ### Resources
-https://docs.vyos.io/en/latest/configuration/interfaces/wireguard.html?highlight=wireguard#site-to-site-vpn
-https://www.wireguard.com/#conceptual-overview
-https://www.wireguard.com/install/
-https://www.wireguard.com/quickstart/
+https://docs.vyos.io/en/latest/configuration/interfaces/wireguard.html?highlight=wireguard#site-to-site-vpn  
+https://www.wireguard.com/#conceptual-overview  
+https://www.wireguard.com/install/  
+https://www.wireguard.com/quickstart/  
 
 
