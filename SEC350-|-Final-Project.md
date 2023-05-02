@@ -41,7 +41,13 @@ To complete this project we needed to install and configure Sysmon. To do that w
 4. Open `C:\Program Files (x86)\ossec-agent\ossec.conf` and add the following 4 lines under `<ossec_config>`  
 ![image](https://user-images.githubusercontent.com/71033480/235768842-d40b59c4-05fb-4882-a7d8-e30bf26d023b.png)
 5. Restart Wazuh agent service using Powershell: `Restart-Service WazuhSvc`  
-6. Open Wazuh dashboard and refresh dashboard, Sysmon rules/alerts should be populating.
+6. Open Wazuh dashboard and refresh dashboard, Sysmon rules/alerts should be populating.  
+  
+Here are some screenshots of the rules that we created working in the Wazuh dashboard  
+![image](https://user-images.githubusercontent.com/71033480/235770124-a46ec3c7-2538-41ba-b0dc-9e735a220b45.png)
+![image](https://user-images.githubusercontent.com/71033480/235769812-515c1c89-f0ed-4b2a-8c30-e4aa438bee9d.png)
+![image](https://user-images.githubusercontent.com/71033480/235769825-0d8e5f48-9e35-4176-9b69-e59aa80d6a95.png)
+
 ## Sources
 - Alvieri, Dominic. “Black Basta Posts Yellow Pages Canada. Pic.twitter.com/rd0knboagr.” Twitter, Twitter, 22 Apr. 2023, https://twitter.com/AlvieriD/status/1649592743683842048. 
 
