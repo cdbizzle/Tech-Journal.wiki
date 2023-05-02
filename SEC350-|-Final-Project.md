@@ -32,6 +32,16 @@ This rule is based off of default rule 60109, which is found in `/var/ossec/rule
 ![image](https://user-images.githubusercontent.com/71033480/235765392-fdca8009-630d-482b-8803-d8ac60f6335f.png)
 These rules were all build in the same way. These custom rules were placed in `local_rules.xml`. The purpose of these rules is to trigger whenever a suspicious executable is run from the machine. These executables are hand picked based on the same Palo Alto Unit 42 report that states that each of these executables are used by Black Basta. Powershell may not seem like it would be a dangerous thing to run in isolation, but on an HR workstation, it rings a bell. Mimikatz is malware and clearly an issue, if this software is running on any machine in your environment there is an issue, especially an HR machine. The next rule is for whoami. Again, nobody in HR is likely going to be using Powershell/CMD, so if someone is running whoami from an HR machine, that activity is suspicious. Lastly, vssadmin, which is a command line tool that manages and displays information about volume shadow copies. There is never a reason for someone in HR to be using this tool, so this alert triggers when that executable is run.
 ## Build Documentation
+To complete this project we needed to install and configure Sysmon. To do that we followed these steps:  
+  
+**wks01**  
+1. Download Sysmon from Microsoft: [here](https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon)  
+2. Copy [this](https://wazuh.com/resources/blog/emulation-of-attack-techniques-and-detection-with-wazuh/sysmonconfig.xml) Sysmon configuration to same directory as Sysmon download, save as `sysmonconfig.xml`  
+3. From an admin Powershell window in the Sysmon directory: `.\Sysmon.exe -accepteula -i sysmonconfig.xml`
+4. Open `C:\Program Files (x86)\ossec-agent\ossec.conf` and add the following 4 lines under `<ossec_config>`  
+![image](https://user-images.githubusercontent.com/71033480/235768842-d40b59c4-05fb-4882-a7d8-e30bf26d023b.png)
+5. Restart Wazuh agent service using Powershell: `Restart-Service WazuhSvc`  
+6. Open Wazuh dashboard and refresh dashboard, Sysmon rules/alerts should be populating.
 ## Sources
 - Alvieri, Dominic. “Black Basta Posts Yellow Pages Canada. Pic.twitter.com/rd0knboagr.” Twitter, Twitter, 22 Apr. 2023, https://twitter.com/AlvieriD/status/1649592743683842048. 
 
