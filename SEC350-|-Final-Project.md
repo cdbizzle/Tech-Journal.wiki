@@ -68,11 +68,6 @@ Add-LocalGroupMember -Group "Administrators" -Member $Username
 
 We downloaded the Mimikatz executable and ran it with PowerShell. 
 
-- TA0007 Discovery
-**T1087.002. Account Discovery: Domain Account** | Uses commands such as `net user /domain` and `net group /domain` 
-
-We run this in our simulation in a PowerShell session
-
 - TA0040 Impact: 
 **T1490. Inhibit System Recovery** | Black Basta deletes Volume Shadow Copies using vssadmin.
 
