@@ -23,6 +23,60 @@ On March 15th, 2023, Black Basta successfully executed their Ransomware on _Yell
 
 This recent incident is a perfect example of Black Basta and how the function as cybercriminals. The group uses a double extortion attack, combining ransomware and data exfiltration to pressure victims into paying ransom, or to sell on dark web marketplaces. They tend to target construction and manufacturing industries, but also has been observed targeting critical infrastructure including public and private health care. The cyber attackers are using sophisticated tactics, techniques, and procedures, and elevate tools like QakBot (A.k.a QBot) & Cobalt Strike to conduct their cybercrime.
 ## Threat Actor TTPs
+Black Basta operators are believed to be distinguished cyber criminals because of the sophistication of the tactics, techniques, and procedures they leverage in their ransomware as a service attacks. The ransomware utilized by Black Basta is coded in C++ and can affect both Windows and Linux operating systems. The attack typically commences with a phishing email and may involve a delay of 2-3 days before progressing further. In some instances, there may be a prolonged period of dormancy following the initial QBot (Qakbot) infection. Once activated, the ransomware encrypts user data using ChaCha20 and RSA-4096 encryption algorithms. It accelerates the encryption process by encrypting data in 64-byte segments and interspersing 128-byte unencrypted segments in between them. The intention is to encrypt as much data as possible before triggering any defense mechanisms. According to [Palo Alto Unit42](https://www.citationmachine.net/bibliographies/f285f375-3c38-4525-9d24-c6df117bc72c), Black Basta has been known to use QBot (Qakbot) as the initial attack vector, followed by lateral movement through compromised networks (Elsad).
+
+![image](https://user-images.githubusercontent.com/71035380/235764093-a4e46e44-0863-4e23-a3a8-7224b6fab2dd.png)
+
+- (Screenshot above is from [Palo Alto Unit42](https://www.citationmachine.net/bibliographies/f285f375-3c38-4525-9d24-c6df117bc72c), visualizing Black Bastas' Attack lifecycle)
+
+#### Summary: 
+- Originates from a spear phishing email with malicious files
+- Uses the SoftPerfect network scanner, netscan.exe
+- Ransomware written in C++ that targets both Linux and Windows operating systems
+- Encrypts data using ChaCha20 and RSA-4096 encryption
+- Encrypts data in chunks, leaving some data unencrypted to speed up process
+- Uses QBot (Qakbot) as initial point of entry, moves laterally from there
+- QBot (Qakbot) is a Windows malware strain that is used as a malware dropped, Black Basta uses it for both initial access and spreading laterally
+- Custom desktop background (shown below) is used to direct victims to a readme.txt file (also shown below)
+- Numerous tools and remote access methods used, QBot (Qakbot), SystemBC, Mimikatz, CobaltStrike, and Rclone
+- Attack vector TTPs include insecure/vulnerable RDP configurations, phishing campaigns, web injections, malicious downloads, and repackaged/infected -installers
+- Files are encrypted with the “.basta” extension
+- Uses a custom tool to show a fake Windows Security GUI that shows “healthy” system status even after Windows Defender has been disabled by the malware
+
+We looked at Black Basta's TTP's and constructed IoC's similar to the threat groups known IoC's. We used the following TTP's that were able to be mapped the the same MiTRE Technique's that Black Basta's TTP's were mapped to (Using [Palo Alto Unit42](https://www.citationmachine.net/bibliographies/f285f375-3c38-4525-9d24-c6df117bc72c)): 
+
+- TA0002 Execution: 
+**T1059.001. Command and Scripting Interpreter: PowerShell** | Black Basta has encoded PowerShell scripts to download additional scripts.
+
+- TA0003 Persistence: 
+**T1136. Create Account** | Black Basta threat actors created accounts with names such as `temp`, `r`, or `admin`
+**T1098. Account Manipulation** | Added newly created accounts to the administrators group to maintain elevated access
+
+We mimicked the above TTPs through a PowerShell script: 
+
+```
+# Create new user
+$Username = "admin"
+$Password = ConvertTo-SecureString "Passwerd!" -AsPlainText -Force
+$LocalUser = New-LocalUser -Name $Username -Password $Password -Description "Temporary user account" -PasswordNeverExpires
+# Add new user to Administrators group
+Add-LocalGroupMember -Group "Administrators" -Member $Username 
+```
+
+- TA0006 Credential Access:
+**T1555. Credentials from Password Stores** | Black Basta uses Mimikatz to dump passwords.
+
+We downloaded the Mimikatz executable and ran it with PowerShell. 
+
+- TA0007 Discovery
+**T1087.002. Account Discovery: Domain Account** | Uses commands such as `net user /domain` and `net group /domain` 
+
+We run this in our simulation in a PowerShell session
+
+- TA0040 Impact: 
+**T1490. Inhibit System Recovery** | Black Basta deletes Volume Shadow Copies using vssadmin.
+
+We ran `vssadmin` in PowerShell
 ## Detection Techniques
 For this project we utilized Wazuh to create alerts for specific notorious Black Basta TTPs. Our goal was to make it as easy as possible for a SOC engineer to detect certain types of activity that indicate a breach/attempted breach. We are pretending that wks01 is an HR department workstation. We build 4 custom rules in Wazuh, one to detect certain usernames being created, and then three other rules that pick up on certain executables running.  
 #### Rule 200022
@@ -56,3 +110,4 @@ Here are some screenshots of the rules that we created working in the Wazuh dash
 - Sharma, Ax. “Yellow Pages Canada Confirms Cyber Attack as Black Basta Leaks Data.” BleepingComputer, BleepingComputer, 25 Apr. 2023, https://www.bleepingcomputer.com/news/security/yellow-pages-canada-confirms-cyber-attack-as-black-basta-leaks-data/. 
  
 ## Roles and Responsibilities
+Jacob worked on the threat actor introduction, and TTPs. He also was in charge of the "red team" side of this project. Cole worked on the detection techniques and build documentation, as well as the "blue team" aspect.
