@@ -105,7 +105,7 @@ Here are some screenshots of the rules that we created working in the Wazuh dash
 ## Sources
 - Alvieri, Dominic. “Black Basta Posts Yellow Pages Canada. Pic.twitter.com/rd0knboagr.” Twitter, Twitter, 22 Apr. 2023,   https://twitter.com/AlvieriD/status/1649592743683842048. 
 
-- HC3. “202303151200 Black Basta Threat Profile Tlpclear - Hhs.gov.” Https://Www.hhs.gov/about/Agencies/Asa/Ocio/hc3/Index.html, 15 Mar. 2023,   https://www.hhs.gov/sites/default/files/black-basta-threat-profile.pdf. 
+- HC3. “202303151200 Black Basta Threat Profile Tlpclear - Hhs.gov.” https://Www.hhs.gov/about/Agencies/Asa/Ocio/hc3/Index.html, 15 Mar. 2023,   https://www.hhs.gov/sites/default/files/black-basta-threat-profile.pdf. 
 
 - Sharma, Ax. “Yellow Pages Canada Confirms Cyber Attack as Black Basta Leaks Data.” BleepingComputer, BleepingComputer, 25 Apr. 2023,   https://www.bleepingcomputer.com/news/security/yellow-pages-canada-confirms-cyber-attack-as-black-basta-leaks-data/. 
 
