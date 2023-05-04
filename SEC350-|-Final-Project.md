@@ -37,7 +37,7 @@ Black Basta operators are believed to be distinguished cyber criminals because o
 - Encrypts data in chunks, leaving some data unencrypted to speed up process
 - Uses QBot (Qakbot) as initial point of entry, moves laterally from there
 - QBot (Qakbot) is a Windows malware strain that is used as a malware dropped, Black Basta uses it for both initial access and spreading laterally
-- Custom desktop background (shown below) is used to direct victims to a readme.txt file (also shown below)
+- Custom desktop background is used to direct victims to a readme.txt file
 - Numerous tools and remote access methods used, QBot (Qakbot), SystemBC, Mimikatz, CobaltStrike, and Rclone
 - Attack vector TTPs include insecure/vulnerable RDP configurations, phishing campaigns, web injections, malicious downloads, and repackaged/infected -installers
 - Files are encrypted with the “.basta” extension
