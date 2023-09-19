@@ -7,6 +7,6 @@
 
 **-p**: Specifies target ports or port ranges for scanning.
 
-**-sV**: Detects service versions running on open ports.
+**-sV**: Detects service versions running on open ports.  
 **-sT**: Indicates a TCP connect scan.  
 **-sU**: Indicates a UDP scan.  
