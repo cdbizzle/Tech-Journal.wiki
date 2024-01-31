@@ -26,3 +26,5 @@
 `Upstream Gateway: 192.168.7.250`  
 `Uncheck "Block RFC1918 Private Networks"`  
 `Add secure admin password`  
+## Week 2 - AD
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/de0b8dc7-64d9-4585-a42f-60c2ec89d8a4)
