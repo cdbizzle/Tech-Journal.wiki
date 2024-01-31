@@ -30,6 +30,8 @@
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/fb0c2320-513b-4de9-9c0b-f8473eba4aea)  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/59320d9e-743a-4fb3-9f82-a6bc2d039ca0)  
 DNS should already be installed, but if not use:  
-![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/be1fb546-f533-4e3d-b397-2d3a6dc5d949)
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/be1fb546-f533-4e3d-b397-2d3a6dc5d949)  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/6f21f827-7eaa-40a8-af56-f2bd820a43ab)
+
 
 
