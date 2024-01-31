@@ -27,4 +27,4 @@
 `Uncheck "Block RFC1918 Private Networks"`  
 `Add secure admin password`  
 ## Week 2 - AD
-![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/1faa2336-678a-4e22-b2c7-cf1a468f2da1)
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/fb0c2320-513b-4de9-9c0b-f8473eba4aea)
