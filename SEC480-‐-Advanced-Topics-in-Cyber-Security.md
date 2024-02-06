@@ -34,6 +34,8 @@ DNS should already be installed, but if not use:
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/6f21f827-7eaa-40a8-af56-f2bd820a43ab)  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/be333ef3-da42-4a1f-84c1-a3e69d52c352)  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/63b028c9-e38f-4888-9d75-9803a2dc970a)  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/a3b03898-3c77-4353-82d8-d32797397d49)  
+
 
 
 
