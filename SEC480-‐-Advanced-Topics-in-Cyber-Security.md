@@ -35,6 +35,13 @@ DNS should already be installed, but if not use:
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/be333ef3-da42-4a1f-84c1-a3e69d52c352)  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/63b028c9-e38f-4888-9d75-9803a2dc970a)  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/a3b03898-3c77-4353-82d8-d32797397d49)  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/22d6b878-c708-4136-b47c-51c19492fa19)  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/cad2d674-4445-4f0c-83ef-d997dbfbcd42)  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/b7ca35b9-a3c1-43f6-aae7-19daec3a4b6d)  
+insert something here about how to create a new domain admin from powershell  
+
+
+
 
 
 
