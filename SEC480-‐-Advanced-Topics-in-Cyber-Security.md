@@ -40,7 +40,7 @@ DNS should already be installed, but if not use:
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/b7ca35b9-a3c1-43f6-aae7-19daec3a4b6d)  
 insert something here about how to create a new domain admin from powershell  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/e8d670f6-a0c0-4a05-8e2f-42aebd383f6d)  
-
+Then restart the dhcp service once all the configurations are complete.  
 
 
 
