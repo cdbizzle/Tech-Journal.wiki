@@ -27,19 +27,35 @@
 `Uncheck "Block RFC1918 Private Networks"`  
 `Add secure admin password`  
 ## Week 2 - AD
+Installing ADDS using the following command:  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/fb0c2320-513b-4de9-9c0b-f8473eba4aea)  
+Create a domain:  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/59320d9e-743a-4fb3-9f82-a6bc2d039ca0)  
 DNS should already be installed, but if not use:  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/be1fb546-f533-4e3d-b397-2d3a6dc5d949)  
+Add a primary zone:  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/6f21f827-7eaa-40a8-af56-f2bd820a43ab)  
+Create A and PTR records:  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/be333ef3-da42-4a1f-84c1-a3e69d52c352)  
+Enable Remote Desktop:  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/63b028c9-e38f-4888-9d75-9803a2dc970a)  
+Install the DHCP server:  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/a3b03898-3c77-4353-82d8-d32797397d49)  
+Use netsh to add security groups:  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/22d6b878-c708-4136-b47c-51c19492fa19)  
+Add an IPv4 DHCP scope:  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/cad2d674-4445-4f0c-83ef-d997dbfbcd42)  
-![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/b7ca35b9-a3c1-43f6-aae7-19daec3a4b6d)  
-insert something here about how to create a new domain admin from powershell  
+Use the following script to create a domain admin:  
+```
+$pass= ConvertTo-SecureString –AsPlainText -Force -String [ENTER PASSWORD HERE]
+New-ADUser -Name "[USERNAME]" -Description "[DESCRIPTION]" -Enabled $true -AccountPassword $pass
+Add-ADGroupMember -Identity "Domain Admins" -Member [USERNAME]
+```  
+Confirm that the user was added to the Domain Admins group: `Get-ADGroupMember "Domain Admins"`  
+  
+Add the DHCP server to the Domain Controller:  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/e8d670f6-a0c0-4a05-8e2f-42aebd383f6d)  
+
 Then restart the dhcp service once all the configurations are complete.  
 
 
