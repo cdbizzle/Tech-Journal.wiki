@@ -94,7 +94,24 @@ Leave default
 10. Stage 2: Set Up vCenter Server  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/5194be35-8429-4c17-a55f-ee87d51806ad)  
   
-11. 
+11. SSO Configuration  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/4cd2d410-3d73-48c0-9bd3-436791d9ced1)  
+  
+12. Configure CEIP
+Uncheck box to opt out  
+  
+13. Click finish and let run
+
+14. Access GUI  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/507032cc-6e32-4347-8f4e-23ab15f45041)  
+  
+15. Right click on vcenter.cole.local -> New Datacenter  
+16. IP: 192.168.7.16 (ESXi host)  
+17. Enter root login  
+18. Virtual machines should auto populate, this is a sign it was done properly  
+19. Review and finish
+20. VMs should now show up in the vSphere Client home page  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/95347c53-29c0-46ec-b453-37326889465b)
 
 
 
