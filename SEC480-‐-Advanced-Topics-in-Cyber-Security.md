@@ -139,6 +139,10 @@ Back in the vSphere Client, add Identity source:
   
 Edit Administrators group in Single Sign On:  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/97a31771-7b33-4a0d-80e7-6c64e93fd981)  
+  
+Log in with Domain user:  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/f0205ae5-88f7-4879-b69b-4ea7b8d6910b)  
+
 
 
 
