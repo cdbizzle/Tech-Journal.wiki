@@ -158,7 +158,15 @@ sudo snap install powershell --classic
 pwsh
 Write-Host $PSVersionTable
 ```
-![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/9d847b08-2750-4d49-8d10-8aa4a6941862)
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/9d847b08-2750-4d49-8d10-8aa4a6941862)  
+  
+Add PowerCLI libraries:  
+```
+Install-Module VMware.PowerCLI -Scope CurrentUser
+Get-Module VMware.PowerCLI -ListAvailable
+Set-PowerCLIConfiguration -InvalidCertificateAction Ignore
+Set-PowerCLIConfiguration -Scope User -ParticipateInCEIP $false
+```
 
 
 
