@@ -56,7 +56,7 @@ Confirm that the user was added to the Domain Admins group: `Get-ADGroupMember "
 Add the DHCP server to the Domain Controller:  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/e8d670f6-a0c0-4a05-8e2f-42aebd383f6d)  
 
-Then restart the dhcp service once all the configurations are complete.  
+Then restart the dhcp service once all the configurations are complete: `Restart-Service dhcpserver`  
 
 
 
