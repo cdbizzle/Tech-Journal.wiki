@@ -143,7 +143,15 @@ Edit Administrators group in Single Sign On:
 Log in with Domain user:  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/f0205ae5-88f7-4879-b69b-4ea7b8d6910b)  
 
-
+Installing Ansible and dependencies:  
+This is done on mgmt  
+```
+sudo apt install sshpass python3-paramiko git
+sudo apt-add-repository ppa:ansible/ansible
+sudo apt update
+sudo apt install ansible
+ansible --version
+```
 
 
 
