@@ -143,7 +143,7 @@ Edit Administrators group in Single Sign On:
 Log in with Domain user:  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/f0205ae5-88f7-4879-b69b-4ea7b8d6910b)  
 
-Installing Ansible and dependencies:  
+### Installing Ansible and dependencies  
 This is done on mgmt  
 ```
 sudo apt install sshpass python3-paramiko git
@@ -152,9 +152,13 @@ sudo apt update
 sudo apt install ansible
 ansible --version
 ```
-
-
-
+### Installing PowerCLI and dependencies 
+```
+sudo snap install powershell --classic
+pwsh
+Write-Host $PSVersionTable
+```
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/9d847b08-2750-4d49-8d10-8aa4a6941862)
 
 
 
