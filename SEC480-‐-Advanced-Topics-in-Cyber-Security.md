@@ -111,6 +111,28 @@ Uncheck box to opt out
 19. Review and finish
 20. VMs should now show up in the vSphere Client home page  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/95347c53-29c0-46ec-b453-37326889465b)
+## Week 4 - Center AD Integration, PowerCLI and Linked Clones
+Install ADCS-Cert-Authority:  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/37b73cd3-5efe-439a-b0a6-5706060d80f1)  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/cf35ff21-d4bc-480f-8d19-c981e46c2324)  
+  
+Create following OU structure:  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/bd467735-034c-4697-8f5b-743c6a068842)  
+  
+Join vCenter to domain:  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/e902e226-aac3-41ea-ad95-2d2ebd5fc712)  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/46ddfb14-aeda-4cc7-ba6e-5126fe9d4cd2)  
+  
+Reboot the node:  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/4bb3d368-3253-413d-bc83-75753d40bdd9)  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/dafe45e4-283a-4754-bf9d-0dd05c6dc194)  
+
+
+
+
+
+
+
 
 
 
