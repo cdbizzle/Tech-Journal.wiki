@@ -83,8 +83,7 @@ Root password: ________
 Leave default  
   
 7. Select datastore  
-![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/132c5235-1aac-4a9b-ba5c-fa5a73e61672)
-
+Select the larger datastore  
   
 8. Configure network settings  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/45f6106a-8fee-455f-acf5-4e9805211822)  
