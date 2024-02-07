@@ -126,6 +126,15 @@ Join vCenter to domain:
 Reboot the node:  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/4bb3d368-3253-413d-bc83-75753d40bdd9)  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/dafe45e4-283a-4754-bf9d-0dd05c6dc194)  
+Rebooting can take up to 15 minutes  
+  
+Use the following command to view the cert:  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/951c581f-43b6-44ea-9cd8-2bb711267d60)  
+  
+Copy the cert to a file named ldap.cert:  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/cdaa69eb-6108-40cc-b02a-62fc358aad3a)  
+
+
 
 
 
