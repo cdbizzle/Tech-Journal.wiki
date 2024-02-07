@@ -134,6 +134,14 @@ Use the following command to view the cert:
 Copy the cert to a file named ldap.cert:  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/cdaa69eb-6108-40cc-b02a-62fc358aad3a)  
 
+Back in the vSphere Client, add Identity source:  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/3479b53d-efa7-4e78-8ea2-eec3909d50cb)  
+  
+Edit Administrators group in Single Sign On:  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/97a31771-7b33-4a0d-80e7-6c64e93fd981)  
+
+
+
 
 
 
