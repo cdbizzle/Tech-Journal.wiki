@@ -55,9 +55,46 @@ Confirm that the user was added to the Domain Admins group: `Get-ADGroupMember "
   
 Add the DHCP server to the Domain Controller:  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/e8d670f6-a0c0-4a05-8e2f-42aebd383f6d)  
-
 Then restart the dhcp service once all the configurations are complete: `Restart-Service dhcpserver`  
 Install Remmina: `sudo snap install remmina`  
+## Week 2 - vCenter
+Configuring vsphere this week was very straight forward. Below are my screenshots outlining this process.  
+  
+I will only specify fields that need to be changed in the setup wizard. Assume defaults if nothing is specified.  
+
+1. Mount the VMware-VCSA ISO to mgmt:  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/1d4ca153-1e4d-43e7-9088-2748e51656b1)
+  
+2. Run the installer:  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/f6fa6ef1-a319-4a2b-ab56-94c9a92339ec)  
+  
+3. Click Install and agree to end user license agreement
+4. Server deployment target  
+ESXi host: 192.168.7.16 (your ESXi host)  
+HTTPS Port: 443  
+User: root  
+Pass: _______  
+  
+5. Set up vCenter Server VM  
+VM name: vcenter  
+Root password: ________  
+  
+6. Select deployment size  
+Leave default  
+  
+7. Select datastore  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/132c5235-1aac-4a9b-ba5c-fa5a73e61672)
+
+  
+8. Configure network settings  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/45f6106a-8fee-455f-acf5-4e9805211822)  
+  
+9. Run Installer  
+  
+10. Stage 2: Set Up vCenter Server  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/5194be35-8429-4c17-a55f-ee87d51806ad)  
+  
+11. 
 
 
 
