@@ -167,13 +167,18 @@ Get-Module VMware.PowerCLI -ListAvailable
 Set-PowerCLIConfiguration -InvalidCertificateAction Ignore
 Set-PowerCLIConfiguration -Scope User -ParticipateInCEIP $false
 ```
+Other useful software:  
+```
+sudo apt install remmina onboard
+sudo snap install code --classic
+```
+### Script to Create Base VMs and Linked Clones
+Thanks to help from [Green Mountain Cyber](https://greenmountaincyber.com/) for the inspiration on these scripts.  
+I wrote and used [this script](https://github.com/cdbizzle/Tech-Journal/blob/master/SYS480/cloner.ps1) to create base VMs.  
+I wrote and used [this script](https://github.com/cdbizzle/Tech-Journal/blob/master/SYS480/linkedcloner.ps1) to create a linked clone.  
 
-
-
-
-
-
-
+### Reflection
+This week I dove deeper into the automation side of the course. I am really enjoying scripting in Powershell and I feel that I am getting more competent with writing my own scripts very quickly. I look forward to editing the scripts I am writing to make them more efficient and powerful as I learn more.
 
 
 
