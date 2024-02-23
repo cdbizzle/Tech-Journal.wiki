@@ -179,6 +179,9 @@ I wrote and used [this script](https://github.com/cdbizzle/Tech-Journal/blob/mas
 
 ### Reflection
 This week I dove deeper into the automation side of the course. I am really enjoying scripting in Powershell and I feel that I am getting more competent with writing my own scripts very quickly. I look forward to editing the scripts I am writing to make them more efficient and powerful as I learn more.
+## Week 5 and 6 - 480-utils.psm1
+### Building the Module
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/bee26933-499a-43b7-b551-4a7bddd9ef7a)
 
 
 
