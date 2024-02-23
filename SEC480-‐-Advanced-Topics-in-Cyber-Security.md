@@ -182,6 +182,10 @@ This week I dove deeper into the automation side of the course. I am really enjo
 ## Week 5 and 6 - 480-utils.psm1
 ### Building the Module
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/bee26933-499a-43b7-b551-4a7bddd9ef7a)
+  
+From the VSCode powershell terminal run: `code $profile`  
+This will open this file shown in the screenshot below  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/6be85737-792e-4acf-8553-4254870e60ca)
 
 
 
