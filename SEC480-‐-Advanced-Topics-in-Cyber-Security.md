@@ -185,9 +185,21 @@ This week I dove deeper into the automation side of the course. I am really enjo
   
 From the VSCode powershell terminal run: `code $profile`  
 This will open this file shown in the screenshot below  
-![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/6be85737-792e-4acf-8553-4254870e60ca)
-
-
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/6be85737-792e-4acf-8553-4254870e60ca)  
+Use the following code inside the above file to point to the location of your module: 
+```
+$env:PSModulePath = $env:PSModulePath + ":/path_to_module"
+```
+  
+Use the following code to "refresh the modules":  
+```
+Import-Module 'name_of_module' -Force
+```
+Code for this week is stored in this repository and linked below  
+Driver: [here](https://github.com/cdbizzle/Tech-Journal/blob/master/SYS480/480driver.ps1)  
+.psm1: [here](https://github.com/cdbizzle/Tech-Journal/blob/master/SYS480/modules/480-utils/480-utils.psm1)  
+.psd1: [here](https://github.com/cdbizzle/Tech-Journal/blob/master/SYS480/modules/480-utils/480-utils.psd1)  
+JSON: [here](https://github.com/cdbizzle/Tech-Journal/blob/master/SYS480/480.json)  
 
 
 
