@@ -367,6 +367,21 @@ sudo apt update
 sudo apt install ansible
 ansible --version
 ```
+I ran into an issue where I needed to disable host key checking within Ansible to allow SSH connections with a password. In a production environment it would be better to use keys here, but for the sake of this lab I am going to disable host key checking.  
+  
+Add the following to `/etc/ansible/ansible.cfg`:  
+```
+[defaults]
+host_key_checking=False
+```
+  
+Now run the following commands:  
+`ansible_ssh_extra_args='-o StrictHostKeyChecking=no'`  
+and  
+`ansible_ssh_common_args='-o StrictHostKeyChecking=no'`  
+  
+Test with an ansible ping:  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/3d7924fe-960b-49f7-aa14-991e2ed66cf7)
 
 
 
