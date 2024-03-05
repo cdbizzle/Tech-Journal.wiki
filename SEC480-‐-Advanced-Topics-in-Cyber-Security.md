@@ -276,7 +276,7 @@ function 480getIP()
 I started by cloning my base VyOS firewall and creating a new linked clone called fw-blue. The output of my script is shown in the following screenshots.  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/a72f69f0-1ec4-42c1-a707-612f40bbab07)  
   
-I created a function that will stop or start a chosen VM
+**Deliverable 3: I created a function that will stop or start a chosen VM**
 ```
 function 480startStop()
 {
@@ -318,7 +318,7 @@ function 480startStop()
 }
 ```
   
-I created this function that will change the network adapter on a chosen VM
+**Deliverable 4: I created this function that will change the network adapter on a chosen VM**
 ```
 function 480setNetwork()
 {
