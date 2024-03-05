@@ -359,7 +359,14 @@ function 480setNetwork()
 }
 ```
 ### 6.3 Ansible Ping
-
+I started by install Ansible on my mgmt machine:  
+```
+sudo apt install sshpass python3-paramiko git
+sudo apt-add-repository ppa:ansible/ansible
+sudo apt update
+sudo apt install ansible
+ansible --version
+```
 
 
 
