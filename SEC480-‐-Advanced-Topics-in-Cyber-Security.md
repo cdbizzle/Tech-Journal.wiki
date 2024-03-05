@@ -381,7 +381,7 @@ and
 `ansible_ssh_common_args='-o StrictHostKeyChecking=no'`  
   
 Test with an ansible ping:  
-![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/3d7924fe-960b-49f7-aa14-991e2ed66cf7)
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/557ce0c5-c82a-4e4e-8c3a-27626cfa89bf)
 
 
 
