@@ -1,4 +1,4 @@
-## Week 1 | Bare Metal 1 - ESXi Setup
+## Milestone 1 | Bare Metal 1 - ESXi Setup
 !!! _This tech journal has been reused from SYS350, not all IPs are going to be exactly configured to this week in SEC480_
 1. Plug a ESXi installer USB  
 2. Login and then use F11 to access the boot menu
@@ -26,7 +26,7 @@
 `Upstream Gateway: 192.168.7.250`  
 `Uncheck "Block RFC1918 Private Networks"`  
 `Add secure admin password`  
-## Week 2 - AD
+## Milestone 2 - AD
 Installing ADDS using the following command:  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/fb0c2320-513b-4de9-9c0b-f8473eba4aea)  
 Create a domain:  
@@ -57,7 +57,7 @@ Add the DHCP server to the Domain Controller:
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/e8d670f6-a0c0-4a05-8e2f-42aebd383f6d)  
 Then restart the dhcp service once all the configurations are complete: `Restart-Service dhcpserver`  
 Install Remmina: `sudo snap install remmina`  
-## Week 2 - vCenter
+## Milestone 3 - vCenter
 Configuring vsphere this week was very straight forward. Below are my screenshots outlining this process.  
   
 I will only specify fields that need to be changed in the setup wizard. Assume defaults if nothing is specified.  
@@ -111,7 +111,7 @@ Uncheck box to opt out
 19. Review and finish
 20. VMs should now show up in the vSphere Client home page  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/95347c53-29c0-46ec-b453-37326889465b)
-## Week 4 - Center AD Integration, PowerCLI and Linked Clones
+## Milestone 4 - Center AD Integration, PowerCLI and Linked Clones
 Install ADCS-Cert-Authority:  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/37b73cd3-5efe-439a-b0a6-5706060d80f1)  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/cf35ff21-d4bc-480f-8d19-c981e46c2324)  
@@ -179,7 +179,7 @@ I wrote and used [this script](https://github.com/cdbizzle/Tech-Journal/blob/mas
 
 ### Reflection
 This week I dove deeper into the automation side of the course. I am really enjoying scripting in Powershell and I feel that I am getting more competent with writing my own scripts very quickly. I look forward to editing the scripts I am writing to make them more efficient and powerful as I learn more.
-## Week 5 and 6 - 480-utils.psm1
+## Milestone 5 - 480-utils.psm1
 ### Building the Module
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/bee26933-499a-43b7-b551-4a7bddd9ef7a)
   
