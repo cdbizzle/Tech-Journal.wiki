@@ -605,5 +605,7 @@ Next, I created the `vyos-config.yml` file. This file is used by Ansible to exec
       shell: nohup bash -c "/usr/bin/sleep 10 && /usr/sbin/shutdown -r now" &
 ```
   
-With the three crucial files (config.boot.j2, fw-blue_vars.txt and vyos-config.yml) created, and in the same directory, the Ansible playbook is ready to go.
+With the three crucial files (config.boot.j2, fw-blue_vars.txt and vyos-config.yml) created, and in the same directory, the Ansible playbook is ready to go. Successful output is shown below along with the command used to achieve it:  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/e12a9286-2b33-4f45-bcd2-47e3101cabc9)
+
 
