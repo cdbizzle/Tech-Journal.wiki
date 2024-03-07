@@ -382,7 +382,228 @@ and
   
 Test with an ansible ping:  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/557ce0c5-c82a-4e4e-8c3a-27626cfa89bf)
+### 6.4 - VyOS Configurations
+Last step of this milestone is to fully automate the configurations for the new VyOS firewall.  
+First step, build a standard config file on fw-blue to see what the final product should look like. I did this by manually typing in all the VyOS commands needed to set up the machine. With this done, I was able to navigate to `/config/config.boot` copy that file over to my mgmt machine to start to build out the automation. This `config.boot` file looked like this when I was done:  
+```
+ interfaces {
+     ethernet eth0 {
+         address 10.0.17.200/24
+         hw-id 00:50:56:8f:4e:16
+     }
+     ethernet eth1 {
+         address 10.0.5.2/24
+         hw-id 00:50:56:8f:7f:80
+     }
+     loopback lo {
+     }
+ }
+ nat {
+     source {
+         rule 10 {
+             outbound-interface eth0
+             source {
+                 address 10.0.5.0/24
+             }
+             translation {
+                 address masquerade
+             }
+         }
+     }
+ }
+ protocols {
+     static {
+         route 0.0.0.0/0 {
+             next-hop 10.0.17.2 {
+             }
+         }
+     }
+ }
+ service {
+     dns {
+     }
+     ssh {
+         listen-address 0.0.0.0
+     }
+ }
+ system {
+     config-management {
+         commit-revisions 100
+     }
+     conntrack {
+         modules {
+             ftp
+             h323
+             nfs
+             pptp
+             sip
+             sqlnet
+             tftp
+         }
+     }
+     console {
+         device ttyS0 {
+             speed 115200
+         }
+     }
+     host-name fw-blue
+     login {
+         user vyos {
+             authentication {
+                 encrypted-password [REDACTED]
+             }
+         }
+     }
+     name-server 10.0.17.4
+     ntp {
+         server time1.vyos.net {
+         }
+         server time2.vyos.net {
+         }
+         server time3.vyos.net {
+         }
+     }
+     syslog {
+         global {
+             facility all {
+                 level info
+             }
+             facility protocols {
+                 level debug
+             }
+         }
+     }
+ }
+```
+  
+This screenshot shows my `fw-blue_vars.txt file`. The first IP (in red) is the IP of the target machine:    
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/bfe9ac4d-37d0-4d34-9b69-f58fd5b7a630)
+
+I then replaced all of the relevant values in the `config.boot` file with the variables from my `fw-blue_vars.txt` file. This created my `config.boot.j2` file which is shown below:  
+```
+interfaces {
+    ethernet eth0 {
+        address {{ wan_ip }}/24
+    }
+    ethernet eth1 {
+        address {{ lan_ip }}/24
+    }
+    loopback lo {
+    }
+}
+nat {
+    source {
+        rule 10 {
+            outbound-interface eth0
+            source {
+                address {{ lan }}
+            }
+            translation {
+                address masquerade
+            }
+        }
+    }
+}
+protocols {
+    static {
+        route 0.0.0.0/0 {
+            next-hop {{ gateway }} {
+            }
+        }
+    }
+}
+service {
+    dns {
+        forwarding {
+            allow-from {{ lan }}/24
+            listen-address {{ lan_ip }}
+            system
+        }
+    }
+    ssh {
+        listen-address 0.0.0.0
+    }
+}
+system {
+    config-management {
+        commit-revisions 100
+    }
+    conntrack {
+        modules {
+            ftp
+            h323
+            nfs
+            pptp
+            sip
+            sqlnet
+            tftp
+        }
+    }
+    console {
+        device ttyS0 {
+            speed 115200
+        }
+    }
+    host-name {{ hostname }}
+    login {
+        user vyos {
+            authentication {
+                encrypted-password {{ password_hash }}
+            }
+        }
+    }
+    name-server {{ nameserver }}
+    ntp {
+        server time1.vyos.net {
+        }
+        server time2.vyos.net {
+        }
+        server time3.vyos.net {
+        }
+    }
+    syslog {
+        global {
+            facility all {
+                level info
+            }
+            facility protocols {
+                level debug
+            }
+        }
+    }
+}
 
 
+// Warning: Do not remove the following line.
+// vyos-config-version: "bgp@3:broadcast-relay@1:cluster@1:config-management@1:conntrack@3:conntrack-sync@2:container@1:dhcp-relay@2:dhcp-server@6:dhcpv6-server@1:dns-forwarding@3:firewall@9:flow-accounting@1:https@4:ids@1:interfaces@26:ipoe-server@1:ipsec@10:isis@2:l2tp@4:lldp@1:mdns@1:monitoring@1:nat@5:nat66@1:ntp@1:openconnect@2:ospf@1:policy@5:pppoe-server@6:pptp@2:qos@1:quagga@10:rpki@1:salt@1:snmp@2:ssh@2:sstp@4:system@25:vrf@3:vrrp@3:vyos-accel-ppp@2:wanloadbalance@3:webproxy@2"
+// Release version: 1.4-rolling-202301010411
+```
+  
+Next, I created the `vyos-config.yml` file. This file is used by Ansible to execute the playbook.  
+```
+- name: vyos network config
+  hosts: vyos
+  vars_prompt:
 
+  - name: password
+    prompt: Enter your new vyos password
+    private: true
+  tasks:
+    - name: Set the password hash fact
+      set_fact:
+        password_hash: "{{ password | password_hash('sha512') }}"
+    - name: load vyos config from template
+      become: yes
+      template:
+        src: config.boot.j2
+        dest: /config/config.boot
+        mode: "0775"
+        owner: root
+        group: vyattacfg
+    - name: bounce and end
+      become: yes
+      shell: nohup bash -c "/usr/bin/sleep 10 && /usr/sbin/shutdown -r now" &
+```
+  
+With the three crucial files (config.boot.j2, fw-blue_vars.txt and vyos-config.yml) created, and in the same directory, the Ansible playbook is ready to go.
 
