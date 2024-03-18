@@ -607,5 +607,17 @@ Next, I created the `vyos-config.yml` file. This file is used by Ansible to exec
   
 With the three crucial files (config.boot.j2, fw-blue_vars.txt and vyos-config.yml) created, and in the same directory, the Ansible playbook is ready to go. Successful output is shown below along with the command used to achieve it:  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/e12a9286-2b33-4f45-bcd2-47e3101cabc9)
+## Milestone 7 - Deploying and Post Provisioning of BlueX Linux Servers
+### 7.1 - Create a Rocky 9 Base VM
+1. To start, I downloaded the Rocky Linux 9.3 x86_64 minimal ISO from [rockylinux.org/download](https://rockylinux.org/download).  
+2. After adding this ISO to datastore2, I created a new VM with the following configurations:  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/98a70369-ca42-4ff0-aaac-cd02e1a6a2bd)
+  
+3. Next, I followed the installation prompts making sure to add a new administrator user.  
+4. Once installed, I ran the following script (linked [here](https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/rhel-sealer.sh)) to prepare the VM for it's "Base" snapshot.  
+5. The script should complete and shut the machine down when it is complete. At this point I took a snapshot called "Base".  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/64caa125-456d-4ae4-ae78-0294fb619be8)  
+### 7.2 - DHCP Services on fw-blue and a static route on fw
+
 
 
