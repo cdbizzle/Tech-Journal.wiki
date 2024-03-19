@@ -624,6 +624,17 @@ First step was creating a static route on _fw_ for 480-WAn traffic destined to t
   
 2. Create the static route using the following configurations:  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/66652c0d-fc30-40c9-b1b1-10a285f495f3)  
+  
+3. Now using ansible I created a DHCP pool on fw-blue. The following files were used for this processes:  
+Inventory: [fw-blue_vars.yml](https://github.com/cdbizzle/Tech-Journal/blob/master/SYS480/fw-blue_vars.yml)  
+Playbook: [vyos-blue.yml](https://github.com/cdbizzle/Tech-Journal/blob/master/SYS480/vyos-blue.yml)  
+Configurations on fw-blue should now show:  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/b673dd06-722e-43a1-a30f-2ec5caa2e820)  
+  
+4. At this point I cloned my Rocky base VM 3 times to create 3 new Rocky VMs named rocky01, rocky02 and rocky03. These were all put on the BLUE network and powered on. All 3 new VMs should pick up a DHCP address from the new DHCP pool:  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/8575a1f4-70f0-49e0-a232-f1dea42cab39)  
+### 7.3 - Post Provisioning Rocky VMs with Ansible
+
 
 
 
