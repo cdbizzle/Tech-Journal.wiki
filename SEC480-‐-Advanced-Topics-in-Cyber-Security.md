@@ -618,6 +618,13 @@ With the three crucial files (config.boot.j2, fw-blue_vars.txt and vyos-config.y
 5. The script should complete and shut the machine down when it is complete. At this point I took a snapshot called "Base".  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/64caa125-456d-4ae4-ae78-0294fb619be8)  
 ### 7.2 - DHCP Services on fw-blue and a static route on fw
+First step was creating a static route on _fw_ for 480-WAn traffic destined to the blue network is routed to fw-blue's eth0 interface. For this I needed to create a "gateway" and then a static route within the pfSense web GUI.  
+1. Create the gateway using the following configurations:  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/06f48d71-6cbf-4969-a681-96745afe5b08)  
+  
+2. Create the static route using the following configurations:  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/66652c0d-fc30-40c9-b1b1-10a285f495f3)  
+
 
 
 
