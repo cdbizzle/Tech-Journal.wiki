@@ -640,6 +640,7 @@ Inventory: [linux.yml](https://github.com/cdbizzle/Tech-Journal/blob/master/SYS4
 Playbook: [rocky-playbook.yml](https://github.com/cdbizzle/Tech-Journal/blob/master/SYS480/rocky-playbook.yml)  
 Command used: `ansible-playbook -i linux.yml --ask-pass rocky-playbook.yml -K`  
 ### 7.4 - Post Provisioning Ubuntu VMs with Ansible
+To accomplish the same tasks from 7.3 but with Ubuntu, not Rocky, I used these two files linked below with ansible.  
 Inventory: [linux.yml](https://github.com/cdbizzle/Tech-Journal/blob/master/SYS480/linux.yml)  
 Playbook: [ubuntu-playbook.yml](https://github.com/cdbizzle/Tech-Journal/blob/master/SYS480/ubuntu-playbook.yml)  
 Command used: `ansible-playbook -i linux.yml --ask-pass ubuntu-playbook.yml -K`  
