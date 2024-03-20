@@ -624,7 +624,7 @@ First step was creating a static route on _fw_ for 480-WAn traffic destined to t
   
 2. Create the static route using the following configurations:  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/66652c0d-fc30-40c9-b1b1-10a285f495f3)  
-  
+ 
 3. Now using ansible I created a DHCP pool on fw-blue. The following files were used for this processes:  
 Inventory: [fw-blue_vars.yml](https://github.com/cdbizzle/Tech-Journal/blob/master/SYS480/fw-blue_vars.yml)  
 Playbook: [vyos-blue.yml](https://github.com/cdbizzle/Tech-Journal/blob/master/SYS480/vyos-blue.yml)  
@@ -634,8 +634,14 @@ Configurations on fw-blue should now show:
 4. At this point I cloned my Rocky base VM 3 times to create 3 new Rocky VMs named rocky01, rocky02 and rocky03. These were all put on the BLUE network and powered on. All 3 new VMs should pick up a DHCP address from the new DHCP pool:  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/8575a1f4-70f0-49e0-a232-f1dea42cab39)  
 ### 7.3 - Post Provisioning Rocky VMs with Ansible
-
-
-
+For this step I used the following files with ansible to accomplish a handful of tasks. Add a public key for my named user, create a sudoers drop-in file for no password elevation to root by my named user, change the hostname, change the DHCP IP address to static. This files are linked below.  
+  
+Inventory: [linux.yml](https://github.com/cdbizzle/Tech-Journal/blob/master/SYS480/linux.yml)  
+Playbook: [rocky-playbook.yml](https://github.com/cdbizzle/Tech-Journal/blob/master/SYS480/rocky-playbook.yml)  
+Command used: `ansible-playbook -i linux.yml --ask-pass rocky-playbook.yml -K`  
+### 7.4 - Post Provisioning Ubuntu VMs with Ansible
+Inventory: [linux.yml](https://github.com/cdbizzle/Tech-Journal/blob/master/SYS480/linux.yml)  
+Playbook: [ubuntu-playbook.yml](https://github.com/cdbizzle/Tech-Journal/blob/master/SYS480/ubuntu-playbook.yml)  
+Command used: `ansible-playbook -i linux.yml --ask-pass ubuntu-playbook.yml -K`  
 
 
