@@ -652,4 +652,18 @@ Using the [official documentation](https://impulse-xdr.com/docs/get-started/inst
 Inventory: [impulse.yml](https://github.com/cdbizzle/Tech-Journal/blob/master/SYS480/impulse-xdr/impulse.yml)  
 Playbook: [manager-playbook.yml](https://github.com/cdbizzle/Tech-Journal/blob/master/SYS480/impulse-xdr/manager-playbook.yml)  
 Command used: `ansible-playbook -i impulse.yml --ask-pass manager-playbook.yml -K`  
+  
+I ran into one main issue while building this playbook. The task called "install impulse xdr manager" was giving me trouble as this involved running a command that spawned three y/n prompts. To solve this, I tried using "except" and [Ansible's build in expect module](https://docs.ansible.com/ansible/latest/collections/ansible/builtin/expect_module.html) but had no luck. Using the "expect" function, I was able to get the commands to run successfully and reply to the prompts automatically, but the task would hang and never complete, even if in the background things were going to plan. Ultimately, this required some editing of on of the scripts that ran during this task. I essentially just removed the prompt functionality from the installer script, and this ran perfectly without the need to use "except".  
+### 8.2 - Building the Agent Playbook
+This playbook was much more straight forward due to the convenient installation functionality of the agent packages for Impulse XDR (thanks devs). 
+  
+Inventory: [impulse.yml](https://github.com/cdbizzle/Tech-Journal/blob/master/SYS480/impulse-xdr/impulse.yml)  
+Playbook: [agent-playbook.yml](https://github.com/cdbizzle/Tech-Journal/blob/master/SYS480/impulse-xdr/agent-playbook.yml)  
+Command used: `ansible-playbook -i impulse.yml --ask-pass agent-playbook.yml -K`  
+  
+As shown in the screenshot below, this playbook relies on some unique variables assigned in the `impulse.yml` inventory file. These variables, "asset" and "preshare" are generated within the Impulse XDR web interface and are used in the agent installation process. The second screenshot shows where this originate when you are adding a new agent to the environment.   
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/2b86fb83-6ec2-46f3-9c31-dc034e055541)  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/c5a71def-b3ea-4c84-9c98-e3a0f4eeaef1)  
+
+
 
