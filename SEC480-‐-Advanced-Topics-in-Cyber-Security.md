@@ -644,5 +644,12 @@ To accomplish the same tasks from 7.3 but with Ubuntu, not Rocky, I used these t
 Inventory: [linux.yml](https://github.com/cdbizzle/Tech-Journal/blob/master/SYS480/linux.yml)  
 Playbook: [ubuntu-playbook.yml](https://github.com/cdbizzle/Tech-Journal/blob/master/SYS480/ubuntu-playbook.yml)  
 Command used: `ansible-playbook -i linux.yml --ask-pass ubuntu-playbook.yml -K`  
-
+## Milestone 8 - Putting the Sec in DevSecOps
+For this milestone I build an Ansible playbook for installing [Impulse XDR](https://github.com/bgenev/impulse-xdr) on a manager box and a different playbook for agent/asset boxes.
+### 8.1 - Building the Manager Playbook
+Using the [official documentation](https://impulse-xdr.com/docs/get-started/install_manager) I built out each tasks in the playbook to run as efficiently as possible.  
+  
+Inventory: [impulse.yml](https://github.com/cdbizzle/Tech-Journal/blob/master/SYS480/impulse-xdr/impulse.yml)  
+Playbook: [manager-playbook.yml](https://github.com/cdbizzle/Tech-Journal/blob/master/SYS480/impulse-xdr/manager-playbook.yml)
+Command used: `ansible-playbook -i impulse.yml --ask-pass manager-playbook.yml -K`  
 
