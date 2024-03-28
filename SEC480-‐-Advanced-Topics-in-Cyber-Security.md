@@ -650,6 +650,6 @@ For this milestone I build an Ansible playbook for installing [Impulse XDR](http
 Using the [official documentation](https://impulse-xdr.com/docs/get-started/install_manager) I built out each tasks in the playbook to run as efficiently as possible.  
   
 Inventory: [impulse.yml](https://github.com/cdbizzle/Tech-Journal/blob/master/SYS480/impulse-xdr/impulse.yml)  
-Playbook: [manager-playbook.yml](https://github.com/cdbizzle/Tech-Journal/blob/master/SYS480/impulse-xdr/manager-playbook.yml)
+Playbook: [manager-playbook.yml](https://github.com/cdbizzle/Tech-Journal/blob/master/SYS480/impulse-xdr/manager-playbook.yml)  
 Command used: `ansible-playbook -i impulse.yml --ask-pass manager-playbook.yml -K`  
 
