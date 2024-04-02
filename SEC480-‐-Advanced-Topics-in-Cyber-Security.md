@@ -664,6 +664,17 @@ Command used: `ansible-playbook -i impulse.yml --ask-pass agent-playbook.yml -K`
 As shown in the screenshot below, this playbook relies on some unique variables assigned in the `impulse.yml` inventory file. These variables, "asset" and "preshare" are generated within the Impulse XDR web interface and are used in the agent installation process. The second screenshot shows where this originate when you are adding a new agent to the environment.   
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/2b86fb83-6ec2-46f3-9c31-dc034e055541)  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/c5a71def-b3ea-4c84-9c98-e3a0f4eeaef1)  
+## Milestone 9 - blue.local
+In this milestone I configured a Windows domain controller on my blue network. The following documentation outlines my steps taken.
+### 9.1 - Server Core Linked Clone
+I started by deploying a linked clone of my Windows Server base image. I named this dc-blue and dropped it on the blue network. The next step was to network this box. By default it picked up a DHCP address, but since it is becoming a domain controller, I statically assigned it. Linked [here](https://github.com/cdbizzle/Tech-Journal/blob/a09dd355746eefda71974f4d0960391914cc8b65/SYS480/modules/480-utils/480-utils.psm1#L371) is my code to the 480setWinIP function that I created to statically assign networking information. This code is also shown in the screenshot below.  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/7e340137-b3fa-414c-8e58-5b540d365058)  
+### 9.2 - ADDS Deployment
+For this chunk of the milestone I built an Ansible playbook to set a local admin password, set the hostname (and reboot), create a new forest/domain named blue.local and create an OU structure. Linked below are the files needed to run this playbook:  
+  
+Inventory: [windows.yml](https://github.com/cdbizzle/Tech-Journal/blob/master/SYS480/windows.yml)  
+Playbook: [windows-playbook.yml](https://github.com/cdbizzle/Tech-Journal/blob/master/SYS480/windows-playbook.yml)  
+Command used: `ansible-playbook -i windows.yml --ask-pass windows-playbook.yml -K`  
 
 
 
