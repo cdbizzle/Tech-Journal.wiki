@@ -675,6 +675,30 @@ For this chunk of the milestone I built an Ansible playbook to set a local admin
 Inventory: [windows.yml](https://github.com/cdbizzle/Tech-Journal/blob/master/SYS480/windows.yml)  
 Playbook: [windows-playbook.yml](https://github.com/cdbizzle/Tech-Journal/blob/master/SYS480/windows-playbook.yml)  
 Command used: `ansible-playbook -i windows.yml --ask-pass windows-playbook.yml -K`  
+## Milestone X - FOG
+In this milestone I configured a Fog server
+### Prep
+- "Rocky 8 Minimal" VM with 2 CPU, 2GB RAM, add a 2nd hard disk (~40GB thin provisioned each disk)
+- Install OpenSSH
+- Create a sudo user
+- Assign hostname (fog)
+- Assign static IP (10.0.17.5 on 480-WAN network)
+- Add A and PTR records
+
+Configure the second disk:  
+- Elevate to root: `sudo -i`
+- Confirm there are 2 disks: `fdisk -l`
+- Configure second disk: `fdisk /dev/sdb`
+- Select `n` for new partition and select all defaults
+- Write the partition: `w`
+- Confirm new partition: `fdisk -l` look for "/dev/sdb1"
+- Format partition: `mkfs.ext4 /dev/sdb1`
+- Create /images directory: `mkdir /images`
+- Edit file: `vim /etc/fstab` to append the following line  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/df2330f9-a44a-44cc-8ae9-572f0782684c)  
+
+
+
 
 
 
