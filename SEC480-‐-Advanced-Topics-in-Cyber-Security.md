@@ -695,7 +695,9 @@ Configure the second disk:
 - Format partition: `mkfs.ext4 /dev/sdb1`
 - Create /images directory: `mkdir /images`
 - Edit file: `vim /etc/fstab` to append the following line  
-![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/df2330f9-a44a-44cc-8ae9-572f0782684c)  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/58369936-f0f9-42ef-af99-24e012c5bdb4)  
+- Mount: `mount -a`
+
 
 
 
