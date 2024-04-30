@@ -99,6 +99,14 @@ sudo apt install mariadb-client
 - Install Wordpress using the following guide: [here](https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-on-centos-7#step-two-install-wordpress). Make sure to use the following command instead of this command shown in the guide: `sudo chown -R www-data:www-data /var/www/html/*`.  
 - Make the following adjustments to `wp-config.php`: 
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/81656f0f-ef68-4141-837c-f74527877974)
+- Clean up `/var/www/html` by deleting `index.html`: `sudo rm index.html`
+- On WEB: `sudo systemctl restart apache2`
+- On MYSQL: `sudo systemctl restart mysql`
+- Navigate to WEB public IP and fill out the GUI Wordpress install and log in
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/03147a2b-f7bf-410a-b7bf-cb9349304dbf)  
+- Once the install in done, the public page will look like this:
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/d9b8bbf2-f6ba-405a-aeb3-bd15016a3477)  
+
 
 
 
