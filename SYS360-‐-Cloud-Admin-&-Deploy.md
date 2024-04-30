@@ -50,6 +50,12 @@ IPv4 CIDR: 10.10.0.0/16
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/4f0237ea-572a-4a4f-80f4-3039fef0f8d6)
 - Add route to NAT gateway on private route table:  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/68dba4de-a092-4629-9be3-cec964137a5f)  
+### Create Security Groups
+- Public security group:  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/a4e59cd1-bbd6-4be0-8a76-fb00642e0c5f)
+- Private security group:  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/b4fcccb4-26bd-426d-9d78-2bfb61da78c6)  
+
 
 
 
