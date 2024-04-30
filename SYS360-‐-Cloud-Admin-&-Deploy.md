@@ -48,6 +48,10 @@ IPv4 CIDR: 10.10.0.0/16
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/f5379fb3-ecb4-4696-a3a7-904d05ccef60)  
 - Add route to allow internet traffic to the VPC:  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/4f0237ea-572a-4a4f-80f4-3039fef0f8d6)
+- Add route to NAT gateway on private route table:  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/68dba4de-a092-4629-9be3-cec964137a5f)  
+
+
 
 
 
