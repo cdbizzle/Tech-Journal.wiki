@@ -65,6 +65,41 @@ IPv4 CIDR: 10.10.0.0/16
 - Launch MySQL box:  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/f8b63669-6103-47c5-a045-177789792db7)  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/f2eb5f61-5bb7-4b8b-b728-22e6a76bc605)  
+### Configure LAMP Stack
+- Start out by connecting via SSH to your finalMYSQL and finalWEB boxes
+- Install updates/upgrades on MYSQL and WEB:  
+```
+sudo apt update -y
+sudo apt upgrade -y
+```
+- On MYSQL install MySQL: `sudo apt install mysql-server`  
+- Set root password:
+```
+sudo -i
+passwd
+```
+- Log into MySQL: `sudo mysql -u root -p`
+- Run following commands then `exit`:
+```
+CREATE DATABASE wordpress;
+CREATE USER wordpressUser@[WEB PRIVATE IP] IDENTIFIED BY '[PASSWORD]';
+GRANT ALL PRIVILEGES ON wordpress TO wordpressUser@[WEB PRIVATE IP];
+FLUSH PRIVILEGES;
+```
+- Edit `/etc/mysql/mysql.conf.d/mysqld.cnf`: 
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/6c8af9e7-4d1e-49ee-b113-687e99a4c10b)  
+- Switch to finalWEB box now and run the following commands:
+```
+sudo apt install apache2
+sudo apt install php
+sudo apt install php-mysqlnd
+sudo apt install php-gd
+sudo apt install mariadb-client
+```
+- Install Wordpress using the following guide: [here](https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-on-centos-7#step-two-install-wordpress). Make sure to use the following command instead of this command shown in the guide: `sudo chown -R www-data:www-data /var/www/html/*`.  
+- Make the following adjustments to `wp-config.php`: 
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/81656f0f-ef68-4141-837c-f74527877974)
+
 
 
 
