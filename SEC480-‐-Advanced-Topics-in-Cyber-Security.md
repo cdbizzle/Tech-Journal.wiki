@@ -709,6 +709,20 @@ Install FOG:
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/49012b9c-5320-498c-9b08-8e13aff5ec9d)  
 - Go back to link in installer script window: navigate to the link shown and run the "Install/Update Now" prompt
 - Press "Enter" on install script window
+- This can take some time, make sure to enter a root password when prompted
+- The server is now reachable through the web GUI
+  
+Image Capture Tasks:
+- Add DHCP Scope Options:  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/2a5e7a1c-10ea-4102-a570-02c83056e751)  
+- Once you have a VM to capture, shutdown, go into "Edit Settings->VM Options->Boot Options":  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/0eec2520-1c25-490f-a527-b3278fc30f57)  
+- Within FOG web GUI:  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/bb14f41e-5b65-4906-8aa8-8164d6c9ef63)  
+
+
+
+
 
 
 
