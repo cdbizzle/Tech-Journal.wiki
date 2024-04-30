@@ -718,7 +718,8 @@ Image Capture Tasks:
 - Once you have a VM to capture, shutdown, go into "Edit Settings->VM Options->Boot Options":  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/0eec2520-1c25-490f-a527-b3278fc30f57)  
 - Within FOG web GUI:  
-![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/bb14f41e-5b65-4906-8aa8-8164d6c9ef63)  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/2f423bb9-5ae6-41f4-a361-9cc9454bda9b)  
+ 
 
 
 
