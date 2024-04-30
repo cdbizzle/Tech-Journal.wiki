@@ -18,6 +18,30 @@
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/6f50d0ea-dcf9-47d0-8000-da40dd51623a)  
 6. Authentication should succeed and the SSH connection will start  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/27c2c914-43fe-4dd2-a60c-0dd8d99eee4c)  
+# Final Project
+This final project is to build the following infrastructure  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/b94d87f7-6226-461d-8d7f-9ab56caff08d)  
+### Creating VPC
+IPv4 CIDR: 10.10.0.0/16  
+- Refer to the following configurations to create the VPC:  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/f16988cb-9d7f-4ff7-90a3-1407da682d64)
+### Creating Subnets
+- Create two new subnets on different availability zones, put them both on the VPC that you just created. See the following screenshot:  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/4b7ae8bd-3701-414d-88a2-569301b70ddc)  
+### Creating Internet Gateway
+- Start by creating the gateway:  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/476471bf-2ddb-4926-8b31-ee2bc83b0df9)  
+- Attach the gateway to VPC:  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/e4520b2a-eac7-4f20-9c3d-be828629317f)  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/f54d3798-35cb-449e-84e8-8da7e97bb700)  
+### Create Routing Table
+- Create the public routing table  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/c1aac155-1100-4db5-9e86-df13e6673106)  
+- Create the private routing table  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/e5cc711a-ba9a-4033-a87d-76fb37ee9ffe)
+
+
+
 
 
 
