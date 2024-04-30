@@ -734,7 +734,7 @@ Image Capture Tasks:
   
 Deploy:
 - Create a new VM with enough disk space
-- Boot Options: check the box
+- Boot Options: check the box  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/53d0ba4f-22b9-4947-9f41-3ca1f8dfc609)  
 - Power machine on, select EFI Network
 - Select "Deploy Image" and enter credentials
