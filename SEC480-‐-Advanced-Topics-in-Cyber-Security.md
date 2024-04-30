@@ -712,7 +712,7 @@ Install FOG:
 - This can take some time, make sure to enter a root password when prompted
 - The server is now reachable through the web GUI
   
-Image Capture Tasks:
+### Capture
 - Add DHCP Scope Options:  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/2a5e7a1c-10ea-4102-a570-02c83056e751)  
 - Once you have a VM to capture, shutdown, go into "Edit Settings->VM Options->Boot Options":  
@@ -732,7 +732,7 @@ Image Capture Tasks:
 - Boot back into EFI Network, and let the capture complete, should show: 
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/cb450153-7ebf-43e9-a7ef-057986a70bed)  
   
-Deploy:
+### Deploy
 - Create a new VM with enough disk space
 - Boot Options: check the box  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/53d0ba4f-22b9-4947-9f41-3ca1f8dfc609)  
