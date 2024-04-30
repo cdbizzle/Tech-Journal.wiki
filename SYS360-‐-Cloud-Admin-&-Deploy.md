@@ -34,11 +34,22 @@ IPv4 CIDR: 10.10.0.0/16
 - Attach the gateway to VPC:  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/e4520b2a-eac7-4f20-9c3d-be828629317f)  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/f54d3798-35cb-449e-84e8-8da7e97bb700)  
+### Create NAT Gateway
+- Make sure to assign an elastic IP for the public IP
+- Use the following configurations to create the NAT gateway:  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/f148e9ff-1871-46ce-b870-0ffece31aeef)  
 ### Create Routing Table
 - Create the public routing table  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/c1aac155-1100-4db5-9e86-df13e6673106)  
 - Create the private routing table  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/e5cc711a-ba9a-4033-a87d-76fb37ee9ffe)
+- Add Subnet Associates for both public and private:  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/136f5d42-6371-4582-853c-42723ee6c71b)  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/f5379fb3-ecb4-4696-a3a7-904d05ccef60)  
+- Add route to allow internet traffic to the VPC:  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/4f0237ea-572a-4a4f-80f4-3039fef0f8d6)
+
+
 
 
 
