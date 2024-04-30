@@ -697,6 +697,20 @@ Configure the second disk:
 - Edit file: `vim /etc/fstab` to append the following line  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/58369936-f0f9-42ef-af99-24e012c5bdb4)  
 - Mount: `mount -a`
+  
+Install FOG:
+- Clone project: `https://github.com/FOGProject/fogproject.git`
+- Turn SELinux off: [link to guide](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html/using_selinux/changing-selinux-states-and-modes_using-selinux#Enabling_and_Disabling_SELinux-Disabling_SELinux_changing-selinux-states-and-modes)
+- Change directory: `cd fogproject/bin`
+- Run installer: `sudo ./installfog.sh`
+- Select the following configurations:  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/a889ad77-44e9-4b8d-a74d-493453a56b46)  
+- Once met with "You still need to install/update your database scheme", open a new terminal window, edit /images directory permissions and firewall-cmd services to meet the following screenshot:  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/49012b9c-5320-498c-9b08-8e13aff5ec9d)  
+- Go back to link in installer script window: navigate to the link shown and run the "Install/Update Now" prompt
+- Press "Enter" on install script window
+
+
 
 
 
