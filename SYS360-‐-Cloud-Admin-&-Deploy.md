@@ -55,6 +55,18 @@ IPv4 CIDR: 10.10.0.0/16
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/a4e59cd1-bbd6-4be0-8a76-fb00642e0c5f)
 - Private security group:  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/b4fcccb4-26bd-426d-9d78-2bfb61da78c6)  
+### Launch Instances
+- Launch jump box:  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/4bb8aca5-4c7d-442e-ac17-d10d2458d112)  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/a9cdf56b-4dc5-4b0d-b005-0a415d41bcce)  
+- Launch web box:  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/d916392f-4bb1-41af-b661-2f78316b96f9)  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/6d9a6aed-3e5b-4d3a-ba33-13cffe27ffe5)  
+- Launch MySQL box:  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/f8b63669-6103-47c5-a045-177789792db7)  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/f2eb5f61-5bb7-4b8b-b728-22e6a76bc605)  
+
+
 
 
 
