@@ -729,7 +729,20 @@ Image Capture Tasks:
 - Click yellow "Capture" button
 - Fill out form:
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/8e08964c-4a43-4bc3-9fc6-73f282809b3e)  
-- 
+- Boot back into EFI Network, and let the capture complete, should show: 
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/cb450153-7ebf-43e9-a7ef-057986a70bed)  
+  
+Deploy:
+- Create a new VM with enough disk space
+- Boot Options: check the box
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/53d0ba4f-22b9-4947-9f41-3ca1f8dfc609)  
+- Power machine on, select EFI Network
+- Select "Deploy Image" and enter credentials
+- Patiently wait for deployment
+
+
+
+
 
 
 
