@@ -716,9 +716,24 @@ Image Capture Tasks:
 - Add DHCP Scope Options:  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/2a5e7a1c-10ea-4102-a570-02c83056e751)  
 - Once you have a VM to capture, shutdown, go into "Edit Settings->VM Options->Boot Options":  
-![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/0eec2520-1c25-490f-a527-b3278fc30f57)  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/d76bc4de-5473-4365-8587-82033883a085)  
 - Within FOG web GUI:  
-![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/2f423bb9-5ae6-41f4-a361-9cc9454bda9b)  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/ba5aa138-2f55-4811-a746-f9567d24cbbb)  
+- Boot up and select "EFI Network":  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/69344a6e-c950-416b-a916-26b94819f9c4)  
+- Select "Quick Registration and Inventory":  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/ab870ed9-9d24-457e-aeb4-fa3d0a48bf11)  
+- Once it completes, shut the machine down before it boots up
+- Host should now show up in web GUI:   
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/379de053-7b07-4a9b-935c-ae5f1f30cf8f)  
+- Click yellow "Capture" button
+- Fill out form:
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/8e08964c-4a43-4bc3-9fc6-73f282809b3e)  
+- 
+
+
+
+
  
 
 
