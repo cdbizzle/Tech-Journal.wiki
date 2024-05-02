@@ -106,7 +106,7 @@ sudo apt install mariadb-client
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/03147a2b-f7bf-410a-b7bf-cb9349304dbf)  
 - Once the install in done, the public page will look like this:
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/d9b8bbf2-f6ba-405a-aeb3-bd15016a3477)  
-## Part 2 - Configuring CloudWatch Monitoring
+## Part 2
 WEB and MySQL boxes will have detailed monitoring configured. Jumpbox will only have basic monitoring. 
 ### Configuring Detailed Monitoring 
 - Select instance of choice, select "Actions->Monitor and troubleshoot->Manage detailed monitoring", check "enable"  
