@@ -106,6 +106,27 @@ sudo apt install mariadb-client
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/03147a2b-f7bf-410a-b7bf-cb9349304dbf)  
 - Once the install in done, the public page will look like this:
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/d9b8bbf2-f6ba-405a-aeb3-bd15016a3477)  
+## Part 2 - Configuring CloudWatch Monitoring
+WEB and MySQL boxes will have detailed monitoring configured. Jumpbox will only have basic monitoring. 
+### Configuring Detailed Monitoring 
+- Select instance of choice, select "Actions->Monitor and troubleshoot->Manage detailed monitoring", check "enable"  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/bf289f2f-b097-4cab-886d-6261a0643ce7)  
+### Configuring Basic Monitoring
+There is nothing needed here, if a box does not have detailed monitoring enabled, it will have basic monitoring enabled by default.
+### Configuring CloudWatch Alarms
+- Select instance of choice, select "Actions->Monitor and troubleshoot->Manage CloudWatch alarms"
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/9913c2f3-af02-49fb-83e7-174b6b9a177b)  
+- Fill out details as needed, in this case I created an alarm anytime CPU Usage is greater than or equal to 80% for more than 5 minutes
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/bf9239fa-2cb4-44aa-a24b-baa7d3ca4738)  
+### Configuring CloudTrail for AWS Auditing
+- Navigate to CloudTrail main page, select "Create trail"
+- Use following configurations:
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/b27d3143-a498-4404-9fce-92c02aa10762)  
+![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/c4666f73-2e90-4569-9b35-e811adce8f5d)  
+
+
+
+
 
 
 
